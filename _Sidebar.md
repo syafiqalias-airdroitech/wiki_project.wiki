@@ -5,7 +5,7 @@
 
 # Documentation
 
-[[FSD|FSD]]
-[[Technical|Technical]]
+* [[FSD|FSD]]
+* [[Technical|Technical]]
 
 # Issues
