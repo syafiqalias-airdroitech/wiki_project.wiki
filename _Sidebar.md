@@ -1,3 +1,3 @@
 This is custom side bar!
 
-(Google)[google.com]
+[Google](https://www.google.com/)
